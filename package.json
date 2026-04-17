@@ -1,0 +1,16 @@
+{
+  "name": "watchservice",
+  "version": "1.0.0",
+  "bin": "index.js",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "nodemailer": "^7.0.10"
+  }
+}

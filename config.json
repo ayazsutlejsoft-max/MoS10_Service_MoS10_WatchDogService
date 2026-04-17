@@ -1,0 +1,27 @@
+{
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "user": "sutlejsoftllp@gmail.com",
+    "pass": "msnvvoarjwgtljwr"
+  },
+  "email": {
+    "to": "ayaz@suttlejsoft.com",
+    "from": "ayaz@suttlejsoft.com"
+  },
+  "paths": {
+    "logDir": "C:\\logs",
+    "queueFolderPath": "D:\\Database",
+    "iisLogDir": "C:\\inetpub\\logs"
+  },
+  "service": {
+    "name": "MoS10AlarmService",
+    "appPoolName": "Mos10"
+  },
+  "thresholds": {
+    "queue": 100,
+    "checkIntervalMs": 120000, 
+    "recheckIntervalMs": 10000,
+    "maxRecheckAttempts": 3
+  }
+}
